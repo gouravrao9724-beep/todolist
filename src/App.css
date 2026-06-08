@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  padding:0;
+  background:#f4f6f9;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App{
+  width:700px;
+  margin:50px auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.App h1{
+  text-align:center;
+  color:#333;
+  margin-bottom:30px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+form{
+  display:flex;
+  gap:10px;
 }
 
-.App-link {
-  color: #61dafb;
+form input{
+  flex:1;
+  padding:15px;
+  font-size:18px;
+  border:2px solid #ddd;
+  border-radius:8px;
+  outline:none;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+form input:focus{
+  border-color:#4f46e5;
+}
+
+form button{
+  padding:15px 25px;
+  border:none;
+  background:#4f46e5;
+  color:white;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+form button:hover{
+  background:#9890eb;
+}
+
+.Outerdiv{
+  margin-top:30px;
+}
+
+.Outerdiv ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.Outerdiv ul li{
+  background:white;
+  color:#333;
+  padding:18px;
+  margin-bottom:12px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+  font-size:20px;
+  position:relative;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.Outerdiv ul li:hover{
+  transform:translateY(-2px);
+}
+
+.Outerdiv ul li span{
+  position:absolute;
+  right:20px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:28px;
+  color:red;
+  cursor:pointer;
+}
+
+.completetodo{
+  background:#d1fae5 !important;
+  color:#065f46 !important;
+  text-decoration:line-through;
 }
